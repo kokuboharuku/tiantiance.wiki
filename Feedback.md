@@ -1,6 +1,6 @@
 # 问题反馈
 
-请通过[仓库 Issues](https://github.com/kokuboharuku/tiantiance/issues)反馈试验版的文章或页面问题。
+请通过[仓库 Issues](https://github.com/kokuboharuku/tiantiance/issues)反馈正式阅读站的文章或页面问题。
 
 建议包含：
 
@@ -10,6 +10,6 @@
 
 Issues 为公开内容，请勿附上密码、令牌、个人订阅链接或带有私人信息的截图。
 
-此入口用于内容勘误与试验站问题，不办理业务操作。提交后可在对应 Issue 查看后续处理。
+此入口用于内容勘误与网站问题，不办理业务操作。提交后可在对应 Issue 查看后续处理。
 
 [返回首页](Home)
