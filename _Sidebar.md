@@ -2,7 +2,7 @@
 
 - [首页](Home)
 - [阅读指南](Reading-Guide)
-- [92篇文章索引](Article-Index)
+- [94篇文章索引](Article-Index)
 - [周榜说明](Weekly-Ranking)
 - [订阅与回访](Subscription)
 - [常见问题](FAQ)
@@ -12,4 +12,4 @@
 
 [评分专题](https://tiantiance.blog/topics/) · [归档](https://tiantiance.blog/archive/)
 
-[试验站](https://tiantiance.blog/) · [讨论](https://github.com/kokuboharuku/tiantiance/discussions)
+[网站](https://tiantiance.blog/) · [讨论](https://github.com/kokuboharuku/tiantiance/discussions)
