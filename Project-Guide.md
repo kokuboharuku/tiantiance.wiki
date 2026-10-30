@@ -1,6 +1,6 @@
 # 项目与贡献指南
 
-本项目是天天测独立静态阅读试验版，使用VuePress、GitHub Actions和GitHub Pages。源码及公开内容在[仓库](https://github.com/kokuboharuku/tiantiance)维护。
+本项目是天天测的静态阅读网站，使用VuePress、GitHub Actions和GitHub Pages。源码及公开内容在[仓库](https://github.com/kokuboharuku/tiantiance)维护。
 
 ## 本地开发
 
@@ -16,7 +16,7 @@ npm run docs:build
 npm run verify
 ```
 
-PR只验证，main通过构建后发布Pages，部署成功后通知IndexNow。IndexNow接受通知不等于搜索引擎已收录。
+PR只验证，main通过构建与独立恢复点校验后发布Pages，部署成功后通知IndexNow。IndexNow接受通知不等于搜索引擎已收录。
 
 ## 贡献与使用
 
