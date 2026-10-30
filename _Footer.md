@@ -1,1 +1,1 @@
-天天测 · reading 静态试验版｜内容快照：2026-10-29｜[Wiki 首页](Home) · [反馈](https://github.com/kokuboharuku/tiantiance/issues)
+天天测 · 正式阅读网站｜内容跟随真实业务发布更新｜[Wiki 首页](Home) · [反馈](https://github.com/kokuboharuku/tiantiance/issues)
