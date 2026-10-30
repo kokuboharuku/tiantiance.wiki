@@ -1,7 +1,9 @@
 # 文章索引
 
-共92篇公开测评，保留原日期与评分。历史信息不代表当前状态。
+当前94篇公开测评，保留原日期与评分。后续最新内容以[网站归档](https://tiantiance.blog/archive/)为准。历史信息不代表当前状态。
 
+- 2026-10-29 · [迷途猫机场测速（第2次） ★ 10](https://tiantiance.blog/jccp/review-a58cf58d651f0aa81c64857b/)
+- 2026-10-29 · [比特冲刺DASHBIT机场测速 ★ 7](https://tiantiance.blog/jccp/review-f1bb3ba4d43d4d2bcc195a6b/)
 - 2026-10-28 · [厚道云机场测速 ★ 6](https://tiantiance.blog/jccp/review-62510c951b8493cf562316a1/)
 - 2026-10-27 · [Nowhere机场测速 ★ 12](https://tiantiance.blog/jccp/review-80886ad91ff17bd8c03e6660/)
 - 2026-10-26 · [小牛智连机场测速 ★ 11](https://tiantiance.blog/jccp/review-112f8a7ebf9155f04eb4704d/)
@@ -95,4 +97,4 @@
 - 2025-11-24 · [Blizzard机场测速 ★ 12](https://tiantiance.blog/jccp/0211241415375/)
 - 2025-11-23 · [光速云机场测速 ★ 13](https://tiantiance.blog/jccp/0211232209465/)
 
-[专题浏览](https://tiantiance.blog/topics/) · [归档](https://tiantiance.blog/archive/) · [首页](Home)
+[返回首页](Home)
